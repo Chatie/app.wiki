@@ -15,11 +15,11 @@ Our Wechaty App is now available on [Google Play](https://play.google.com/store/
 
 # Alpha Tester
 
-1. Join Wechaty Google Plus Community: https://plus.google.com/communities/113076295760323769877
-1. Visit https://play.google.com/apps/testing/io.wechaty.app
+1. Join [Wechaty Google Plus Community](https://plus.google.com/communities/113076295760323769877)
+1. Join [Wechaty App Alpha Testing Program](https://play.google.com/apps/testing/io.wechaty.app)
 
 After that, you can install the very Alpha version of Wechaty App
 
 # Beta Tester
 
-1. Visit https://play.google.com/apps/testing/io.wechaty.app
+1. Join [Wechaty App Beta Testing Program](https://play.google.com/apps/testing/io.wechaty.app)

@@ -1,14 +1,12 @@
-# Android
-
 Our Wechaty App is now available on [Google Play](https://play.google.com/store/apps/details?id=io.wechaty.app).
 
 <a href='https://play.google.com/store/apps/details?id=io.wechaty.app&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png'/></a>
 
-## Alpha Tester
+### Alpha Tester
 
 Contact us.
 
-## Beta Tester
+### Beta Tester
 
 1. Join [Wechaty Google Plus Community](https://plus.google.com/communities/113076295760323769877)
 1. Join [Wechaty App Alpha Testing Program](https://play.google.com/apps/testing/io.wechaty.app)

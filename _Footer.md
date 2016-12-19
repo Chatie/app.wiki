@@ -1,1 +1,1 @@
-© 2016 Wechaty
+© 2016 Wechaty - License: `CC BY-SA 4.0`

@@ -1,1 +1,1 @@
-Copyright 2016© Wechaty.IO
+© 2016 Wechaty

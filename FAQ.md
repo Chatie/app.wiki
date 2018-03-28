@@ -10,5 +10,5 @@
 ...
 /android-sdk-linux/tools/android update sdk -u -a -t 11
 ```
-See: https://github.com/rebeccahughes/react-native-device-info/issues/167#issuecomment-352168582
-See Also: https://stackoverflow.com/a/41078173/1123955
+* See: https://github.com/rebeccahughes/react-native-device-info/issues/167#issuecomment-352168582
+* See Also: https://stackoverflow.com/a/41078173/1123955
